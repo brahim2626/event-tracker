@@ -1,10 +1,10 @@
 import { useState } from "react";
 import EventForm from "./components/EventForm.jsx";
 import EventList from "./components/EventList.jsx";
+import UserSummary from "./components/UserSummary.jsx";
 import "./app.css";
 
 function App() {
-  // Incrémenté après chaque création → EventList se recharge
   const [refreshTrigger, setRefreshTrigger] = useState(0);
 
   function handleEventCreated() {
@@ -16,6 +16,7 @@ function App() {
       <h1>Event Tracker</h1>
       <EventForm onEventCreated={handleEventCreated} />
       <EventList refreshTrigger={refreshTrigger} />
+      <UserSummary />
     </div>
   );
 }
