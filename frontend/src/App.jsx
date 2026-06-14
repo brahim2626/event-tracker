@@ -1,15 +1,20 @@
 import { useState } from "react";
+import EventForm from "./components/EventForm.jsx";
 import EventList from "./components/EventList.jsx";
 import "./app.css";
 
 function App() {
-  // refreshTrigger : incrémenté après chaque création d'événement
-  // pour forcer le rechargement de la liste
+  // Incrémenté après chaque création → EventList se recharge
   const [refreshTrigger, setRefreshTrigger] = useState(0);
+
+  function handleEventCreated() {
+    setRefreshTrigger((n) => n + 1);
+  }
 
   return (
     <div className="container">
       <h1>Event Tracker</h1>
+      <EventForm onEventCreated={handleEventCreated} />
       <EventList refreshTrigger={refreshTrigger} />
     </div>
   );
