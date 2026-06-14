@@ -4,14 +4,13 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.config import settings
+from app.routes import events  # ← nouveau
 
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    # Exécuté au démarrage de l'application
     print("Starting Event Tracker API...")
     yield
-    # Exécuté à l'arrêt de l'application
     print("Shutting down Event Tracker API...")
 
 
@@ -30,6 +29,8 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+# Enregistrement des routers             ← nouveau
+app.include_router(events.router)
 
 @app.get("/health", tags=["health"])
 def health():
