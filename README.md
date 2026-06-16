@@ -28,11 +28,11 @@ C'est tout. Aucune étape cachée.
 
 ## Interface
 
-### Liste des événements avec filtres
-![Liste des événements](https://github.com/user-attachments/assets/ca0b209f-e7de-4be3-b4bb-2b6e039e2386)
-
 ### Création d'un événement
-![Formulaire de création](https://github.com/user-attachments/assets/5da9a94c-656e-49d8-a0b6-9eddc173eec9)
+![Liste des événements](https://github.com/user-attachments/assets/5da9a94c-656e-49d8-a0b6-9eddc173eec9)
+
+### Liste des événements avec filtres
+![Formulaire de création](https://github.com/user-attachments/assets/ca0b209f-e7de-4be3-b4bb-2b6e039e2386)
 
 ### Résumé d'activité utilisateur
 ![Résumé utilisateur](https://github.com/user-attachments/assets/d8f31f19-a970-47d8-8136-173580207c07)
