@@ -25,13 +25,13 @@ C'est tout. Aucune étape cachée.
 | Health check | http://localhost:8000/health |
 
 ---
-
+ 
 ## Interface
 
-### Création d'un événement
+### Liste des événements avec filtres
 ![Liste des événements](https://github.com/user-attachments/assets/5da9a94c-656e-49d8-a0b6-9eddc173eec9)
 
-### Liste des événements avec filtres
+### Création d'un événement
 ![Formulaire de création](https://github.com/user-attachments/assets/ca0b209f-e7de-4be3-b4bb-2b6e039e2386)
 
 ### Résumé d'activité utilisateur
