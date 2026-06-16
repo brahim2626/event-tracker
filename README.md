@@ -9,12 +9,12 @@ Mini API de suivi d'événements utilisateurs — test technique réalisé avec 
 **Prérequis : Docker Desktop démarré**
 
 ```bash
-git clone https://github.com/<ton-user>/event-tracker.git
+git clone https://github.com/brahim2626/event-tracker.git
 cd event-tracker
 cp .env.example .env
 docker-compose up --build
 ```
-
+============================
 C'est tout. Aucune étape cachée.
 
 | Service | URL |
